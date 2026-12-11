@@ -1,0 +1,16 @@
+﻿COURSE_CLASSIFICATIONS = {
+    ("UCR", "ECON", "002"): ("Macroeconomics", "Introductory"),
+    ("UCR", "ECON", "003"): ("Microeconomics", "Introductory"),
+    ("UCR", "ECON", "101"): ("Econometrics/Statistics", "Intermediate"),
+    ("UCR", "ECON", "102"): ("Microeconomics", "Intermediate"),
+    ("UCR", "ECON", "104B"): ("Microeconomics", "Intermediate"),
+    ("UCR", "ECON", "105A"): ("Macroeconomics", "Intermediate"),
+    ("UCR", "ECON", "105B"): ("Macroeconomics", "Intermediate"),
+    ("UCR", "ECON", "107"): ("Econometrics/Statistics", "Intermediate"),
+    ("UCR", "ECON", "108"): ("Econometrics/Statistics", "Intermediate"),
+    ("UCR", "ECON", "135"): ("Other", "Advanced"),
+    ("UCR", "ECON", "201B"): ("Macroeconomics", "Graduate"),
+    ("UCR", "BUS", "153"): ("Microeconomics", "Advanced"),
+    ("UCR", "BUS", "162"): ("Microeconomics", "Advanced"),
+    ("BU", "ECON", "315"): ("Microeconomics", "Advanced"),
+}
